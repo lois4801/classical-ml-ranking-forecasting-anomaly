@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Classical ML Ranking, Forecasting, and Drift Monitor</title>
+  <desc id="desc">Deep emerald and warm gold banner for the classical machine learning suite.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090D12"/>
+      <stop offset="0.55" stop-color="#0C1614"/>
+      <stop offset="1" stop-color="#102018"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FCD34D"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.42" r="0.45">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#glow)"/>
+  <rect x="18" y="18" width="1164" height="304" rx="22" fill="none" stroke="#10B981" stroke-opacity="0.35"/>
+  <rect x="28" y="28" width="1144" height="284" rx="18" fill="none" stroke="#F59E0B" stroke-opacity="0.22"/>
+
+  <g transform="translate(78 78)">
+    <rect x="0" y="78" width="18" height="86" rx="4" fill="#10B981"/>
+    <rect x="28" y="42" width="18" height="122" rx="4" fill="#34D399"/>
+    <rect x="56" y="18" width="18" height="146" rx="4" fill="url(#gold)"/>
+    <rect x="84" y="58" width="18" height="106" rx="4" fill="#059669"/>
+    <path d="M6 70 C 36 48, 62 22, 96 36" fill="none" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="96" cy="36" r="5" fill="#FCD34D"/>
+  </g>
+
+  <text x="230" y="118" fill="#F59E0B" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="4">JAY LOIS  ·  CLASSICAL ML SUITE</text>
+  <text x="230" y="176" fill="#F8FAFC" font-family="Georgia, 'Times New Roman', serif" font-size="42">Ranking, Forecasting</text>
+  <text x="230" y="228" fill="#10B981" font-family="Georgia, 'Times New Roman', serif" font-size="42">&amp; Statistical Drift</text>
+  <text x="230" y="274" fill="#D1FAE5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18">Learning-to-rank  ·  Walk-forward demand forecasts  ·  Anomaly detection  ·  PSI / KS / KL / Wasserstein</text>
+
+  <g transform="translate(930 86)">
+    <circle cx="78" cy="78" r="70" fill="none" stroke="#10B981" stroke-width="2" stroke-opacity="0.7"/>
+    <circle cx="78" cy="78" r="52" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 7"/>
+    <path d="M78 28 L92 70 L78 62 L64 70 Z" fill="#F59E0B"/>
+    <circle cx="78" cy="78" r="8" fill="#10B981"/>
+    <text x="78" y="168" text-anchor="middle" fill="#FDE68A" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" letter-spacing="2">DETERMINISTIC</text>
+  </g>
+</svg>
