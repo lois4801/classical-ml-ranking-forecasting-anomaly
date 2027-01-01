@@ -1,0 +1,384 @@
+{
+  "all_quality_gates_passed": true,
+  "anomaly": {
+    "metrics": {
+      "f1": 0.717948717948718,
+      "pr_auc": 0.9907304930519216,
+      "precision": 0.56,
+      "recall": 1.0
+    },
+    "n_test": 592,
+    "n_test_anomalies": 28,
+    "n_train_normal": 1036,
+    "quality_gate_passed": true,
+    "seed": 11,
+    "threshold": 0.5901983756766637
+  },
+  "drift": {
+    "quality_gate_passed": true,
+    "scenarios": {
+      "moderate": {
+        "bins": 10,
+        "features": [
+          {
+            "feature": "latency_ms",
+            "kl_divergence": 0.18967818992269408,
+            "ks_pvalue": 1.67852927309427e-36,
+            "ks_statistic": 0.2608333333333333,
+            "metric_severity": {
+              "kl": "WARN",
+              "ks": "CRITICAL",
+              "psi": "CRITICAL",
+              "wasserstein": "CRITICAL"
+            },
+            "psi": 0.3821864877585768,
+            "severity": "CRITICAL",
+            "wasserstein": 3.7367667414330237,
+            "wasserstein_normalized": 0.6365938893104831
+          },
+          {
+            "feature": "error_rate",
+            "kl_divergence": 0.011880314454415144,
+            "ks_pvalue": 0.019970298699420835,
+            "ks_statistic": 0.06166666666666665,
+            "metric_severity": {
+              "kl": "OK",
+              "ks": "OK",
+              "psi": "OK",
+              "wasserstein": "OK"
+            },
+            "psi": 0.024041701572882775,
+            "severity": "OK",
+            "wasserstein": 0.0016699660599253422,
+            "wasserstein_normalized": 0.1019573815984735
+          },
+          {
+            "feature": "cpu_utilization",
+            "kl_divergence": 0.10762475263159108,
+            "ks_pvalue": 1.30812196290232e-19,
+            "ks_statistic": 0.1908333333333334,
+            "metric_severity": {
+              "kl": "WARN",
+              "ks": "WARN",
+              "psi": "WARN",
+              "wasserstein": "WARN"
+            },
+            "psi": 0.21776193089818385,
+            "severity": "WARN",
+            "wasserstein": 0.032967559566678684,
+            "wasserstein_normalized": 0.4706190406386206
+          },
+          {
+            "feature": "queue_depth",
+            "kl_divergence": 0.005610427024563238,
+            "ks_pvalue": 0.4750559862007373,
+            "ks_statistic": 0.03416666666666668,
+            "metric_severity": {
+              "kl": "OK",
+              "ks": "OK",
+              "psi": "OK",
+              "wasserstein": "OK"
+            },
+            "psi": 0.01122101351169524,
+            "severity": "OK",
+            "wasserstein": 0.4616055279833802,
+            "wasserstein_normalized": 0.050916365799861515
+          }
+        ],
+        "n_current": 1200,
+        "n_reference": 1200,
+        "overall_severity": "CRITICAL",
+        "severity_counts": {
+          "CRITICAL": 1,
+          "OK": 2,
+          "WARN": 1
+        },
+        "thresholds": {
+          "kl_critical": 0.2,
+          "kl_warn": 0.05,
+          "ks_critical": 0.2,
+          "ks_warn": 0.1,
+          "psi_critical": 0.25,
+          "psi_warn": 0.1,
+          "wasserstein_critical": 0.6,
+          "wasserstein_warn": 0.25
+        }
+      },
+      "none": {
+        "bins": 10,
+        "features": [
+          {
+            "feature": "latency_ms",
+            "kl_divergence": 0.0043224184075763075,
+            "ks_pvalue": 0.22221069846009378,
+            "ks_statistic": 0.04250000000000004,
+            "metric_severity": {
+              "kl": "OK",
+              "ks": "OK",
+              "psi": "OK",
+              "wasserstein": "OK"
+            },
+            "psi": 0.008713057127574394,
+            "severity": "OK",
+            "wasserstein": 0.42470376781473385,
+            "wasserstein_normalized": 0.0723523414935756
+          },
+          {
+            "feature": "error_rate",
+            "kl_divergence": 0.011880314454415144,
+            "ks_pvalue": 0.019970298699420835,
+            "ks_statistic": 0.06166666666666665,
+            "metric_severity": {
+              "kl": "OK",
+              "ks": "OK",
+              "psi": "OK",
+              "wasserstein": "OK"
+            },
+            "psi": 0.024041701572882775,
+            "severity": "OK",
+            "wasserstein": 0.0016699660599253422,
+            "wasserstein_normalized": 0.1019573815984735
+          },
+          {
+            "feature": "cpu_utilization",
+            "kl_divergence": 0.006750843356922881,
+            "ks_pvalue": 0.866145815463733,
+            "ks_statistic": 0.02416666666666667,
+            "metric_severity": {
+              "kl": "OK",
+              "ks": "OK",
+              "psi": "OK",
+              "wasserstein": "OK"
+            },
+            "psi": 0.01347918634934436,
+            "severity": "OK",
+            "wasserstein": 0.0025417551805044587,
+            "wasserstein_normalized": 0.036284104747513264
+          },
+          {
+            "feature": "queue_depth",
+            "kl_divergence": 0.005610427024563238,
+            "ks_pvalue": 0.4750559862007373,
+            "ks_statistic": 0.03416666666666668,
+            "metric_severity": {
+              "kl": "OK",
+              "ks": "OK",
+              "psi": "OK",
+              "wasserstein": "OK"
+            },
+            "psi": 0.01122101351169524,
+            "severity": "OK",
+            "wasserstein": 0.4616055279833802,
+            "wasserstein_normalized": 0.050916365799861515
+          }
+        ],
+        "n_current": 1200,
+        "n_reference": 1200,
+        "overall_severity": "OK",
+        "severity_counts": {
+          "CRITICAL": 0,
+          "OK": 4,
+          "WARN": 0
+        },
+        "thresholds": {
+          "kl_critical": 0.2,
+          "kl_warn": 0.05,
+          "ks_critical": 0.2,
+          "ks_warn": 0.1,
+          "psi_critical": 0.25,
+          "psi_warn": 0.1,
+          "wasserstein_critical": 0.6,
+          "wasserstein_warn": 0.25
+        }
+      },
+      "severe": {
+        "bins": 10,
+        "features": [
+          {
+            "feature": "latency_ms",
+            "kl_divergence": 5.298929909986033,
+            "ks_pvalue": 0.0,
+            "ks_statistic": 0.7783333333333334,
+            "metric_severity": {
+              "kl": "CRITICAL",
+              "ks": "CRITICAL",
+              "psi": "CRITICAL",
+              "wasserstein": "CRITICAL"
+            },
+            "psi": 7.042190889610219,
+            "severity": "CRITICAL",
+            "wasserstein": 14.336766741433026,
+            "wasserstein_normalized": 2.4424050874971144
+          },
+          {
+            "feature": "error_rate",
+            "kl_divergence": 4.662320464703656,
+            "ks_pvalue": 1.1283212112435902e-264,
+            "ks_statistic": 0.6683333333333334,
+            "metric_severity": {
+              "kl": "CRITICAL",
+              "ks": "CRITICAL",
+              "psi": "CRITICAL",
+              "wasserstein": "CRITICAL"
+            },
+            "psi": 6.0243870225219665,
+            "severity": "CRITICAL",
+            "wasserstein": 0.056704152857920735,
+            "wasserstein_normalized": 3.4619906894465036
+          },
+          {
+            "feature": "cpu_utilization",
+            "kl_divergence": 4.956947913155709,
+            "ks_pvalue": 0.0,
+            "ks_statistic": 0.7316666666666667,
+            "metric_severity": {
+              "kl": "CRITICAL",
+              "ks": "CRITICAL",
+              "psi": "CRITICAL",
+              "wasserstein": "CRITICAL"
+            },
+            "psi": 6.5636795691591985,
+            "severity": "CRITICAL",
+            "wasserstein": 0.15796755956667866,
+            "wasserstein_normalized": 2.255021066540659
+          },
+          {
+            "feature": "queue_depth",
+            "kl_divergence": 0.40059456365040336,
+            "ks_pvalue": 2.1863789977738155e-78,
+            "ks_statistic": 0.38000000000000006,
+            "metric_severity": {
+              "kl": "CRITICAL",
+              "ks": "CRITICAL",
+              "psi": "CRITICAL",
+              "wasserstein": "CRITICAL"
+            },
+            "psi": 0.8624479349450886,
+            "severity": "CRITICAL",
+            "wasserstein": 11.918336976240953,
+            "wasserstein_normalized": 1.3146255155552395
+          }
+        ],
+        "n_current": 1200,
+        "n_reference": 1200,
+        "overall_severity": "CRITICAL",
+        "severity_counts": {
+          "CRITICAL": 4,
+          "OK": 0,
+          "WARN": 0
+        },
+        "thresholds": {
+          "kl_critical": 0.2,
+          "kl_warn": 0.05,
+          "ks_critical": 0.2,
+          "ks_warn": 0.1,
+          "psi_critical": 0.25,
+          "psi_warn": 0.1,
+          "wasserstein_critical": 0.6,
+          "wasserstein_warn": 0.25
+        }
+      }
+    },
+    "seed": 19
+  },
+  "forecasting": {
+    "conformal_alpha": 0.1,
+    "conformal_method": "walk_forward_adaptive_normalized_conformal",
+    "conformal_normalized_radius": 0.4055555344963442,
+    "horizon": 7,
+    "interval_coverage": 0.8714285714285714,
+    "mae_lift_vs_seasonal_naive": 1.6159642319703398,
+    "mean_evaluation_interval_radius": 6.668915789648912,
+    "metrics": {
+      "ensemble": {
+        "mae": 3.7226897967736736,
+        "mape": 2.630140360460482,
+        "rmse": 5.706181672356168,
+        "smape": 2.6612627834486315
+      },
+      "gbdt": {
+        "mae": 4.877225298043163,
+        "mape": 3.4358611005108286,
+        "rmse": 7.393213681950379,
+        "smape": 3.455844253648622
+      },
+      "ridge": {
+        "mae": 3.734252378735532,
+        "mape": 2.6398413948728376,
+        "rmse": 5.711451930927238,
+        "smape": 2.6707848616273493
+      },
+      "seasonal_naive": {
+        "mae": 5.338654028744013,
+        "mape": 3.7951225743071735,
+        "rmse": 8.028090409623294,
+        "smape": 3.8233442290145137
+      }
+    },
+    "n_calibration_origins": 30,
+    "n_days": 840,
+    "n_evaluation_origins": 30,
+    "n_origins": 60,
+    "nominal_coverage": 0.9,
+    "quality_gate_passed": true,
+    "residual_correction_weight": 0.2,
+    "ridge_weight": 0.8,
+    "seed": 7
+  },
+  "generated_at_utc": "2027-01-01T22:53:49+00:00",
+  "numpy": "2.6.0",
+  "python": "3.12.16",
+  "quality_gates": {
+    "anomaly": true,
+    "drift": true,
+    "forecasting": true,
+    "ranking": true
+  },
+  "ranking": {
+    "best_method": "pairwise_gbdt",
+    "feature_names": [
+      "bm25",
+      "semantic_similarity",
+      "title_overlap",
+      "freshness",
+      "popularity",
+      "category_match",
+      "price_affinity",
+      "engagement_rate"
+    ],
+    "k": 10,
+    "methods": {
+      "baseline_bm25": {
+        "map@10": 0.4120793751002084,
+        "mrr": 0.7606060606060606,
+        "n_queries": 66.0,
+        "ndcg@10": 0.5006041808795794,
+        "precision@10": 0.5121212121212121
+      },
+      "pairwise_gbdt": {
+        "map@10": 0.9064665050924972,
+        "mrr": 1.0,
+        "n_queries": 66.0,
+        "ndcg@10": 0.941512127154133,
+        "precision@10": 0.7681818181818182
+      },
+      "pointwise_gbdt": {
+        "map@10": 0.8851703209342098,
+        "mrr": 1.0,
+        "n_queries": 66.0,
+        "ndcg@10": 0.9252130781146617,
+        "precision@10": 0.7560606060606061
+      }
+    },
+    "n_test_queries": 66,
+    "n_test_rows": 1211,
+    "n_train_queries": 154,
+    "n_train_rows": 2863,
+    "ndcg_lift_vs_bm25": 0.44090794627455365,
+    "quality_gate_passed": true,
+    "seed": 42
+  },
+  "scikit_learn": "1.10.0",
+  "suite": "classical-ml-ranking-forecasting-anomaly",
+  "version": "1.0.0"
+}

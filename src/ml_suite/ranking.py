@@ -50,7 +50,7 @@ def _group_slices(query_ids: NDArray[np.int64]) -> list[NDArray[np.int64]]:
 
 def _order_by_score(scores: NDArray[np.float64], tie_break: NDArray[np.int64]) -> NDArray[np.int64]:
     """Descending score order with a deterministic document-index tie break."""
-    return np.lexsort((tie_break, -scores))
+    return np.asarray(np.lexsort((tie_break, -scores)), dtype=np.int64)
 
 
 def evaluate_ranking(
