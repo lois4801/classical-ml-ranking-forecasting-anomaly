@@ -158,7 +158,7 @@ def _quantile_edges(reference: NDArray[np.float64], bins: int) -> NDArray[np.flo
     edges = edges.astype(np.float64)
     edges[0] = -np.inf
     edges[-1] = np.inf
-    return edges
+    return np.asarray(edges, dtype=np.float64)
 
 
 def _bin_proportions(
